@@ -1,0 +1,90 @@
+ATELIER MÉCA — LICENCE D'UTILISATION
+
+Copyright © 2026 Atelier Méca (auteur : mouadh40s). Tous droits réservés.
+
+
+1. Ce que couvre cette licence
+
+Cette licence s'applique à l'application Atelier Méca et à tout ce que contient ce
+dépôt : le code source, les textes des leçons, les quiz, les flashcards, les trucs et
+astuces, les schémas 2D et 3D, les illustrations, l'écran d'accueil, le logo, ainsi
+que l'organisation et la structure de l'ensemble.
+
+Ces éléments sont protégés par le droit d'auteur (Code de la propriété intellectuelle).
+Aucun droit n'est cédé en dehors de ce qui est expressément autorisé ci-dessous.
+
+
+2. Ce qui est autorisé
+
+Toute personne peut, gratuitement :
+- utiliser l'application, depuis son adresse officielle, à titre personnel et sans but
+  commercial ;
+- consulter le code source sur GitHub, pour s'informer de son fonctionnement.
+
+
+3. Ce qui est interdit sans accord écrit de l'auteur
+
+Il est interdit, en tout ou en partie, et par quelque moyen que ce soit :
+- de copier, reproduire ou télécharger le code ou le contenu pour le réutiliser ;
+- de modifier, adapter, traduire ou créer une œuvre dérivée ;
+- de republier, redistribuer, héberger ou mettre en ligne l'application ou son contenu
+  ailleurs, y compris sous un autre nom ;
+- de vendre, louer, sous-licencier ou exploiter commercialement l'application ou son
+  contenu, y compris dans une formation payante ;
+- d'intégrer l'application ou une partie de son contenu dans un autre produit,
+  logiciel, site ou application ;
+- d'extraire de façon systématique le contenu (textes, quiz, schémas), notamment pour
+  constituer une base de données ou entraîner un modèle d'intelligence artificielle ;
+- de retirer ou de modifier les mentions de droit d'auteur.
+
+Les conditions d'utilisation de GitHub permettent de consulter et de forker un dépôt
+public sur GitHub. Un fork ne donne aucun droit supplémentaire : le code et le contenu
+forkés ne peuvent pas être utilisés, modifiés ni publiés en dehors de ces conditions.
+
+
+4. Composants tiers
+
+Les composants suivants ne sont pas couverts par cette licence et restent sous leur
+propre licence :
+- three.js, chargé depuis cdnjs : licence MIT, © les auteurs de three.js ;
+- les polices Barlow Condensed, IBM Plex Sans et IBM Plex Mono, chargées depuis
+  Google Fonts : SIL Open Font License 1.1.
+
+Les noms de marques et de modèles de véhicules cités appartiennent à leurs
+propriétaires respectifs. Ils sont cités à titre d'information. Atelier Méca n'est
+affilié à aucun constructeur ni à aucun équipementier.
+
+
+5. Avertissement et responsabilité
+
+Le contenu d'Atelier Méca est pédagogique et donné à titre indicatif. Il ne remplace ni
+la documentation du constructeur, ni une formation professionnelle, ni l'avis d'un
+professionnel qualifié. Toute intervention sur un véhicule se fait sous la seule
+responsabilité de la personne qui la réalise, en respectant les consignes de sécurité
+et les procédures du constructeur.
+
+L'application est fournie « en l'état », sans garantie d'exactitude, d'exhaustivité ni
+de disponibilité. Dans les limites prévues par la loi, l'auteur ne peut être tenu
+responsable des dommages, directs ou indirects, résultant de l'utilisation de
+l'application ou de son contenu.
+
+
+6. Données
+
+La progression, les réglages et les éventuelles clés API restent stockés dans le
+navigateur de l'utilisateur. L'auteur ne collecte aucune donnée. Les questions posées à
+l'assistant IA sont envoyées directement par le navigateur au fournisseur d'IA choisi
+par l'utilisateur, selon les conditions de ce fournisseur.
+
+
+7. Demandes d'autorisation
+
+Pour toute utilisation non prévue par cette licence, une autorisation écrite et
+préalable de l'auteur est nécessaire. Les demandes se font en ouvrant une issue sur le
+dépôt GitHub : https://github.com/mouadh40s/meca
+
+
+8. Droit applicable
+
+Cette licence est régie par le droit français. Tout litige relève des tribunaux
+français compétents.
